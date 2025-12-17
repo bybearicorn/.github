@@ -1,12 +1,5 @@
-## Hi there 👋
+## Hi 👋
 
-<!--
+Bearicorn builds secure, self-hosted digital tools focused on encrypted communication, file handling, and secrets management for organizations like militaries, corporations, banks, and devops teams. The platform emphasizes full control of software, hardware, and systems to strengthen security infrastructure rather than convenience. 
 
-**Here are some ideas to get you started:**
-
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+A decentralized solution designed to protect against modern and future threats, including post-quantum adversaries.
